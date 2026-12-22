@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="utf-8"?>
+<meta id="19bdf3b2-8521-4339-91db-ed9dd3a1aa00">
+	<meta id="38b79e77-5be2-4214-a286-ea2008be3123" name="Prefab">
+		<meta id="28c4865e-799b-4bc7-8131-894c886a9959" name="RSMaterialPositions">
+			<meta id="cb128aa3-aec2-4852-8b60-c9b17a1eee08" name="RS_PLANKS">
+				<meta id="2e1a567b-7f2f-418a-adf7-2dc42be90316" name="pos_PLANKS_00"/>
+				<meta id="d1769146-0b89-47c0-b18a-357c40af118a" name="pos_PLANKS_01"/>
+				<meta id="4c33642e-5348-483e-a547-9c22ff74b32f" name="pos_PLANKS_02"/>
+				<meta id="971c666b-b7bf-4896-8cea-2284d3f0b733" name="pos_PLANKS_03"/>
+				<meta id="d5343451-df9a-4e2c-b2fb-89d331a8fad9" name="pos_PLANKS_04"/>
+				<meta id="d792722f-b702-4e4a-aeff-beab5d30ecca" name="pos_PLANKS_05"/>
+				<meta id="7dc18d97-8817-46eb-91f7-fb79dc6c7109" name="pos_PLANKS_06"/>
+				<meta id="9c9e9420-d7f7-451c-bcb2-d83030112f5c" name="pos_PLANKS_07"/>
+				<meta id="3eacd623-4083-4093-ae17-b867bcf43e40" name="pos_PLANKS_08"/>
+				<meta id="eb2983cc-6c0e-4e85-bfff-5a1897b3c2ff" name="pos_PLANKS_09"/>
+				<meta id="16f3fbbf-0f41-40a1-8dc6-b51315df7a43" name="pos_PLANKS_10"/>
+				<meta id="40fa2339-b45c-4887-8368-54bd863afab3" name="pos_PLANKS_11"/>
+				<meta id="9da6998e-0e02-4720-bcb5-94a770379c74" name="pos_PLANKS_12"/>
+				<meta id="8b4c27f6-2d68-4203-877e-becd8df9c370" name="pos_PLANKS_13"/>
+				<meta id="a652a7ac-6de3-4488-a8eb-355269570811" name="pos_PLANKS_14"/>
+				<meta id="5f3ba59d-c4fb-4dcf-a765-d826e0faf57a" name="pos_PLANKS_15"/>
+				<meta id="3a798dd8-9337-4a94-b746-95d1651bae44" name="pos_PLANKS_16"/>
+				<meta id="08e62aef-41ac-486a-bf08-ec49ae38a9cf" name="pos_PLANKS_17"/>
+				<meta id="26d5b0f8-1fea-4325-98d8-07957306c781" name="pos_PLANKS_18"/>
+				<meta id="b5cc2ba9-273e-424d-b6d5-8bcfc4d7a1bc" name="pos_PLANKS_19"/>
+				<meta id="d4b31cf6-07e9-4f2a-a4cd-d3b17cc739d8" name="pos_PLANKS_20"/>
+				<meta id="6e1b4124-f43f-4a81-8569-763ad7858436" name="pos_PLANKS_21"/>
+				<meta id="4c42ea92-2dc1-4e9b-b7ac-d9d10bec1d2e" name="pos_PLANKS_22"/>
+				<meta id="0415257e-108e-4b95-84b6-dcc4ecc08540" name="pos_PLANKS_23"/>
+				<meta id="c1304444-af1a-4e2e-90d9-64b6dbc514f7" name="pos_PLANKS_24"/>
+			</meta>
+			<meta id="ea960031-d6e0-4c8f-a347-83d4bae9fc15" name="RS_POLISHSTONE">
+				<meta id="46db6c16-c563-462a-82b6-bdfbb73df591" name="pos_POLISHSTONE_00"/>
+				<meta id="976a9ada-f4af-4044-8e9b-282312f3a8ef" name="pos_POLISHSTONE_01"/>
+				<meta id="5c180d83-7400-4682-903d-bb6096d23aac" name="pos_POLISHSTONE_02"/>
+				<meta id="f3b083a1-8ed8-4c75-aad7-180b7fdd87fd" name="pos_POLISHSTONE_03"/>
+				<meta id="af29aa84-d74f-4751-b186-c27dd4d29601" name="pos_POLISHSTONE_04"/>
+				<meta id="0e94ada8-6043-4eb5-8af0-6ba2e933a66b" name="pos_POLISHSTONE_05"/>
+				<meta id="1e16d095-f0db-4586-8c12-a3f047007f35" name="pos_POLISHSTONE_06"/>
+				<meta id="716e9dd9-bd28-4b55-b1fc-7ef81e4138c3" name="pos_POLISHSTONE_07"/>
+				<meta id="38a39d9b-0f3d-4ab6-b4c1-7d4c376b1611" name="pos_POLISHSTONE_08"/>
+				<meta id="4c82aaec-9e22-4512-8f76-370b745c58fa" name="pos_POLISHSTONE_09"/>
+				<meta id="fec52f8a-0017-4f06-ae68-0aff8c49f951" name="pos_POLISHSTONE_10"/>
+				<meta id="9944fda7-2de2-49de-83ea-6cfc56814dc9" name="pos_POLISHSTONE_11"/>
+				<meta id="ae11356d-52b3-4285-a009-4c132a12efa5" name="pos_POLISHSTONE_12"/>
+				<meta id="8a8b0aff-8779-4130-a9fe-93ba5a3628ec" name="pos_POLISHSTONE_13"/>
+				<meta id="81a9d410-dc7e-409f-9d97-62869732a471" name="pos_POLISHSTONE_14"/>
+				<meta id="2a98ca5f-313b-4c50-a73a-c7b7dc13b304" name="pos_POLISHSTONE_15"/>
+				<meta id="b285827b-8b8f-4749-b003-f2c6a16d5a39" name="pos_POLISHSTONE_16"/>
+				<meta id="bc867f0c-852c-4eac-b2dd-8e2333dd5355" name="pos_POLISHSTONE_17"/>
+				<meta id="69abfd62-459c-4ff8-b28a-92e9cef97e51" name="pos_POLISHSTONE_18"/>
+				<meta id="6bbb04fa-c8b7-49de-81bd-a5eb041322f1" name="pos_POLISHSTONE_19"/>
+				<meta id="d5f1ae03-2904-4f65-b485-edf78e5bbfe3" name="pos_POLISHSTONE_20"/>
+				<meta id="9e1823e9-eb4a-4f8a-b9bd-573e603af834" name="pos_POLISHSTONE_21"/>
+				<meta id="34af1620-3acb-45e3-b75f-0411bc84c879" name="pos_POLISHSTONE_22"/>
+				<meta id="fefc107e-7b63-452e-bc25-22730f28eb43" name="pos_POLISHSTONE_23"/>
+				<meta id="bb31ad75-609a-4137-a23c-dbcff7f2d169" name="pos_POLISHSTONE_24"/>
+			</meta>
+			<meta id="099c41f0-66b4-48a5-b178-735b5faf7fad" name="RS_STONES">
+				<meta id="ba4fd23f-175a-42aa-a036-29e2851a1896" name="pos_STONES_00"/>
+				<meta id="a8ee6325-3a0d-4fad-bd71-34603e48c8ca" name="pos_STONES_01"/>
+				<meta id="6ccce638-bc44-4eeb-9c73-798599b7e487" name="pos_STONES_02"/>
+				<meta id="d846b98f-1f45-4ac9-8aaf-82b551a46a6f" name="pos_STONES_03"/>
+				<meta id="e937ce2a-a448-44db-ac86-569fc0caf48e" name="pos_STONES_04"/>
+				<meta id="f9cb38c0-99cc-4f4a-9d7f-d7e4cad190da" name="pos_STONES_05"/>
+				<meta id="4521a60e-2c89-4f7d-b2b6-c26406cb48b8" name="pos_STONES_06"/>
+				<meta id="c7902b26-0621-4144-ba66-eeae4b53e749" name="pos_STONES_07"/>
+				<meta id="7ac8bed8-7769-41c9-a171-ca6981974f25" name="pos_STONES_08"/>
+				<meta id="e55f1bf8-6474-4c61-8756-926f49ed9bf8" name="pos_STONES_09"/>
+				<meta id="e5c3b1e8-546a-4056-b219-4b6c0b5b40b5" name="pos_STONES_10"/>
+				<meta id="3daf7630-b043-46c8-8fb2-35004025b559" name="pos_STONES_11"/>
+				<meta id="206c0458-2317-4530-a9b5-067a1883a128" name="pos_STONES_12"/>
+				<meta id="7ba4012e-3111-476a-ac3a-15da7c84a623" name="pos_STONES_13"/>
+				<meta id="2e2a8a37-4ea1-4923-974b-c9212086bdac" name="pos_STONES_14"/>
+			</meta>
+			<meta id="82c46838-b1f9-418a-9516-1443143f8256" name="RS_TRUNKS">
+				<meta id="8c2b8992-b1df-4d20-b515-bc97f7b9d50d" name="pos_TRUNKS_00"/>
+				<meta id="41fd8c22-dba9-4874-888e-12ce7c87ca85" name="pos_TRUNKS_01"/>
+				<meta id="def6b085-b420-4a42-973d-82565aa0fcad" name="pos_TRUNKS_02"/>
+				<meta id="d226ff9c-cd05-42bd-b7d8-8e753bd87bfa" name="pos_TRUNKS_03"/>
+				<meta id="cbe52e91-7f10-4e88-957e-3969955e8cfb" name="pos_TRUNKS_04"/>
+				<meta id="cbdbabca-59bc-4995-b31a-0539b46403a3" name="pos_TRUNKS_05"/>
+				<meta id="13ce78e9-e45e-44a1-ae41-5246daa675cb" name="pos_TRUNKS_06"/>
+				<meta id="bde081f0-06a2-4106-8d51-05d533714816" name="pos_TRUNKS_07"/>
+				<meta id="fde09b85-cb07-4069-8e97-09a023a4d882" name="pos_TRUNKS_08"/>
+				<meta id="50bf9233-e67d-4a64-b279-9f695f1cc6ea" name="pos_TRUNKS_09"/>
+				<meta id="82fbcd4f-285e-4fef-8682-3b052a23f395" name="pos_TRUNKS_10"/>
+				<meta id="b041833a-56ab-47bc-b087-953129228946" name="pos_TRUNKS_11"/>
+				<meta id="765cf62c-6a0f-441d-9a54-80ee1ed52e79" name="pos_TRUNKS_12"/>
+				<meta id="59b45552-1c49-4080-a8ee-30858d49c3c3" name="pos_TRUNKS_13"/>
+				<meta id="84b118f9-5fb2-4af0-b229-d0ef17e30d6a" name="pos_TRUNKS_14"/>
+				<meta id="666ca3b1-164c-42bd-897d-8d1aad6e995f" name="pos_TRUNKS_15"/>
+				<meta id="bfd08078-8c28-460e-a5f0-da7e100d0e5e" name="pos_TRUNKS_16"/>
+				<meta id="4a84043a-11cf-478f-af9d-73d42edcbf9f" name="pos_TRUNKS_17"/>
+				<meta id="6765e1ad-e164-4c27-b778-2d5bfc202ac7" name="pos_TRUNKS_18"/>
+				<meta id="0422de6c-bc4a-46b7-9ad1-300bfff3fa2f" name="pos_TRUNKS_19"/>
+				<meta id="5bb3b3b8-9525-43f9-ae91-4f2939e65e87" name="pos_TRUNKS_20"/>
+				<meta id="343689e7-ad11-4aeb-b019-dad132ed8494" name="pos_TRUNKS_21"/>
+				<meta id="48ce766f-e290-4ed3-aa79-670883ea3bdf" name="pos_TRUNKS_22"/>
+				<meta id="334a9cac-aeb0-4412-92cb-8b39688c6b67" name="pos_TRUNKS_23"/>
+				<meta id="9148cf07-2e39-4d3e-8e3f-9ee1710d7482" name="pos_TRUNKS_24"/>
+			</meta>
+		</meta>
+	</meta>
+</meta>
+<importer type="GamCFbxImporterConfiguration">
+	<WorkFilePath value="utf8:"/>
+	<Md5Checksum value="7417bca1f54aa3c7da44990daff9d2f8"/>
+	<ModelVersion value="50"/>
+	<LodGenerationProvider value="SIMPLYGON"/>
+	<Scale value="1"/>
+	<PatchMeshOffset value="true"/>
+	<UniqueNodeName value="false"/>
+	<ImportAnimation value="false"/>
+	<IgnoreRootAnimation value="false"/>
+	<FlipXAxis value="true"/>
+	<ZUpSource value="false"/>
+	<MergeDuplicateMeshes value="true"/>
+	<GenerateLod value="false"/>
+	<OverrideExistingLod value="false"/>
+	<NodeConfig type="GenCFbxNodeConfig">
+		<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+		<ChildList>
+			<Item type="GenCFbxNodeConfig">
+				<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+				<ChildList>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_00"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_01"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_02"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_03"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_04"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_05"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_06"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_07"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_08"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_09"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_10"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_11"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_12"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_13"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_14"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_15"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_16"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_17"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_18"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_19"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_20"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_21"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_22"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_23"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_PLANKS_24"/>
+							</Item>
+						</ChildList>
+						<NodeName value="RS_PLANKS"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_00"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_01"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_02"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_03"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_04"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_05"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_06"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_07"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_08"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_09"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_10"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_11"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_12"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_13"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_14"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_15"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_16"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_17"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_18"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_19"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_20"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_21"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_22"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_23"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_POLISHSTONE_24"/>
+							</Item>
+						</ChildList>
+						<NodeName value="RS_POLISHSTONE"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_00"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_01"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_02"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_03"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_04"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_05"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_06"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_07"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_08"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_09"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_10"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_11"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_12"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_13"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_STONES_14"/>
+							</Item>
+						</ChildList>
+						<NodeName value="RS_STONES"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_00"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_01"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_02"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_03"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_04"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_05"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_06"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_07"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_08"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_09"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_10"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_11"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_12"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_13"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_14"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_15"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_16"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_17"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_18"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_19"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_20"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_21"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_22"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_23"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="pos_TRUNKS_24"/>
+							</Item>
+						</ChildList>
+						<NodeName value="RS_TRUNKS"/>
+					</Item>
+				</ChildList>
+				<NodeName value="RSMaterialPositions"/>
+			</Item>
+		</ChildList>
+		<NodeName value="Prefab"/>
+	</NodeConfig>
+	<MaterialList/>
+</importer>
+

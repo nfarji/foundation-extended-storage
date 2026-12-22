@@ -1,0 +1,21 @@
+{
+  "BUILDINGS": {
+    "FES_WAREHOUSE_NAME": "FES | Extended Warehouse",
+    "FES_WAREHOUSE_DESC": "Generic warehouse with three optional parts: stores resources, materials, goods and luxury goods.",
+    "FES_WH_A_NAME": "FES | Extended Warehouse A",
+    "FES_WH_B_NAME": "FES | Extended Warehouse B",
+    "FES_WH_C_NAME": "FES | Extended Warehouse C",
+    "FES_WH_WORKER_LABEL": "Transporters +",
+    "FES_WH_WORKER_NAME": "Extended Warehouse transporter",
+    "FES_GRANARY_NAME": "FES | Extended Granary",
+    "FES_GRANARY_DESC": "Generic granary with three optional parts: stores the same food and tavern drinks as the game's granary.",
+    "FES_GR_A_NAME": "FES | Extended Granary A",
+    "FES_GR_B_NAME": "FES | Extended Granary B",
+    "FES_GR_C_NAME": "FES | Extended Granary C",
+    "FES_GR_WORKER_LABEL": "Transporters +",
+    "FES_GR_WORKER_NAME": "Extended Granary transporter"
+  },
+  "BUILDING_TYPES": {
+    "BUILDING_TYPE_FES": "Foundation Extended Storage"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "BUILDINGS": {
+    "FES_WAREHOUSE_NAME": "FES | Depósito extendido",
+    "FES_WAREHOUSE_DESC": "Depósito genérico con tres piezas opcionales: guarda recursos, materiales, bienes y bienes de lujo.",
+    "FES_WH_A_NAME": "FES | Depósito extendido A",
+    "FES_WH_B_NAME": "FES | Depósito extendido B",
+    "FES_WH_C_NAME": "FES | Depósito extendido C",
+    "FES_WH_WORKER_LABEL": "Transportistas +",
+    "FES_WH_WORKER_NAME": "Transportista del depósito extendido",
+    "FES_GRANARY_NAME": "FES | Granero extendido",
+    "FES_GRANARY_DESC": "Granero genérico con tres piezas opcionales: guarda los mismos alimentos y bebidas de taberna que el granero del juego.",
+    "FES_GR_A_NAME": "FES | Granero extendido A",
+    "FES_GR_B_NAME": "FES | Granero extendido B",
+    "FES_GR_C_NAME": "FES | Granero extendido C",
+    "FES_GR_WORKER_LABEL": "Transportistas +",
+    "FES_GR_WORKER_NAME": "Transportista del granero extendido"
+  },
+  "BUILDING_TYPES": {
+    "BUILDING_TYPE_FES": "Foundation Extended Storage"
+  }
+}

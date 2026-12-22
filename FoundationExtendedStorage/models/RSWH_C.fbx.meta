@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8"?>
+<meta id="70bc47d0-1f73-40ba-a859-dc3dc16fddda">
+	<meta id="370175db-d9ad-4873-a48e-105ee2f57916" type="group" folder="true" name="Materials"/>
+	<meta id="168b0177-83a8-456d-a8bc-97813173e828" type="group" folder="true" name="Meshes">
+		<meta id="092438fa-07ce-4111-93e5-a46c054767e5" name="WC01Mesh00_Tex_Gen_WoodPlanks_Trim_01A_Diff"/>
+		<meta id="c25267e6-8c48-4688-af6a-14af6964e604" name="WC01Mesh00_Tex_Gen_Rustic_Stone_02A_Diff"/>
+		<meta id="c6e03f89-0408-4240-9a61-5199a7f4e1d6" name="WC01Mesh00_Tex_Gen_Rope_01A_Diff"/>
+		<meta id="2abbb991-49c4-4fa9-8a7a-99e6c65bec12" name="WC01Mesh00_Mat_GEN_Metal_Trim_02B_Diff"/>
+		<meta id="55c1924a-439e-47e5-8407-d558a2024d93" name="WC01Mesh01_Tex_Gen_WoodPlanks_Trim_01A_Diff"/>
+		<meta id="a4408749-464b-4bb8-b203-824a9af32bd8" name="WC01Mesh01_Tex_GEN_Roof_Stone_01A_Diff"/>
+	</meta>
+	<meta id="e08ec44d-6c2b-46f3-8d88-b28a77134cf7" name="Prefab">
+		<meta id="5e8252c8-f3e3-4893-994b-161b273e3085" scriptingId="FES_WC01_PREFAB" name="WarehouseCPart">
+			<meta id="e2e579b4-cba0-4d6b-aa44-60c3dedfb06d" name="PATH_A_0"/>
+			<meta id="bdc001e2-9f9d-4a1c-9a27-95f0abd088c2" name="Attach_Major_L"/>
+			<meta id="64ed35d5-816b-4955-9bd8-d12e6a6f4528" name="Attach_Major_R"/>
+			<meta id="5c05597e-fbdf-4583-936e-65ec3989a150" name="Attach_Major_InL"/>
+			<meta id="1ac4ed48-9fc7-4137-85c5-72b4ac59e402" name="Attach_Major_InR"/>
+			<meta id="cccad76a-05af-43c9-84b5-5c98d1c374a6" name="Attach_Major_InCnr1X"/>
+			<meta id="e7af1c5a-a685-4308-9e37-e426968357fc" name="Attach_Major_InCnr1Z"/>
+			<meta id="101ff16a-33d9-4fd2-85ae-59ea350d6366" name="Attach_Major_InCnr2X"/>
+			<meta id="264dec1b-b74f-4cf3-99ff-29dc13b47980" name="Attach_Major_InCnr2Z"/>
+			<meta id="ac894665-89e2-433d-aa6d-b91906f3db06" name="Attach_Major_InCnr3X"/>
+			<meta id="df09b347-6543-4781-a1d1-42ebc625dd8d" name="Attach_Major_InCnr3Z"/>
+			<meta id="9108cc1f-9eb1-42da-ad82-90a1b66f7f67" name="Attach_Major_InCnr4X"/>
+			<meta id="8126f11c-300c-49c1-ab62-3a4b9ddb46f5" name="Attach_Major_InCnr4Z"/>
+			<meta id="daf9da72-0d54-43c1-a647-7e4432501077" name="Attach_Major_InMidZP0"/>
+			<meta id="130b4352-0825-452d-b05d-bccbbd189f7a" name="Attach_Major_InMidZP1"/>
+			<meta id="290de1f8-48cd-40ed-a27d-ae13d8d9cf4c" name="Attach_Major_InMidZP2"/>
+			<meta id="e69088d0-02fb-4bba-b4df-2c04ab91d50d" name="Attach_Major_InMidZN0"/>
+			<meta id="185f4a26-b57c-4748-a3ab-2967a03692fa" name="Attach_Major_InMidZN1"/>
+			<meta id="18a4b372-656f-4e1f-8837-eb8aed280d88" name="Attach_Major_InMidZN2"/>
+			<meta id="9f0b4575-f28f-420c-ae54-32e4c8a7d386" name="Attach_Major_InMidXP1"/>
+			<meta id="fd702d60-3eb8-4936-af54-08e8e4c1df14" name="Attach_Major_InMidXP2"/>
+			<meta id="e402f518-3d42-4c4f-98a4-7ecd4e933941" name="Attach_Major_InMidXN1"/>
+			<meta id="9506f63a-1365-45a9-828b-609d0832923c" name="Attach_Major_InMidXN2"/>
+			<meta id="de5f468e-7f48-4f45-b062-5be3915a35c2" name="Attach_Major_MidZP0"/>
+			<meta id="4f595f03-0aa0-45ef-89c1-5d1f8ba099f7" name="Attach_Major_MidZP1"/>
+			<meta id="b89e2bd8-174c-4f2d-a5a8-09ac2a458d5d" name="Attach_Major_MidZP2"/>
+			<meta id="6c4a221d-d78e-44f3-a7af-25c2bb15ba32" name="Attach_Major_MidZN0"/>
+			<meta id="f264a6ef-0f7c-40e1-a1e1-a22ea0c62915" name="Attach_Major_MidZN1"/>
+			<meta id="1746e50f-3b05-4a1d-aae6-92dce82038c8" name="Attach_Major_MidZN2"/>
+			<meta id="06179883-00c4-42c9-b52d-bde1676c398f" name="Attach_Major_MidXP1"/>
+			<meta id="9122a91f-cf1f-46e8-861f-bd42ad32a051" name="Attach_Major_MidXP2"/>
+			<meta id="de753082-3c93-4f63-9337-450f83bfeaaa" name="Attach_Major_MidXN1"/>
+			<meta id="86226d9d-d707-4639-bd4d-bc41fddaf581" name="Attach_Major_MidXN2"/>
+			<meta id="484234ba-7763-48e0-9e85-d623ca8764eb" name="Attach_Major_CtrZP"/>
+			<meta id="4f0654e0-928b-4242-bb89-4ddce73229df" name="Attach_Major_CtrXP"/>
+			<meta id="a64fe6d5-b8f3-40e7-a6d7-658f314ee951" name="Attach_Major_CtrZN"/>
+			<meta id="34d2ef9b-cc99-4252-b79e-3073bf1bb978" name="Attach_Major_CtrXN"/>
+			<meta id="74ad7140-a274-4b93-a56f-423cd32aad44" name="Attach_Major_GapXP"/>
+			<meta id="9869efad-03a9-4144-a15a-4f7e232dd0bb" name="Attach_Major_GapXN"/>
+			<meta id="97d0a6cc-2374-4e6d-aa91-6539cfc1a935" name="Attach_Major_GapZP"/>
+			<meta id="fdbcce67-c631-4128-abd0-b41fde495083" name="Attach_Major_GapZN"/>
+			<meta id="18f0cff9-5616-4f2f-8558-1f932fac2e6e" name="Attach_Major_Cnr1X"/>
+			<meta id="6796fd6d-0d7e-478c-a6cb-d863faa6e52e" name="Attach_Major_Cnr1Z"/>
+			<meta id="9c1794fb-74e6-481b-ae9e-4db12153499f" name="Attach_Major_Cnr2X"/>
+			<meta id="0465c086-e83f-44a5-9c3d-7f77f7274217" name="Attach_Major_Cnr2Z"/>
+			<meta id="5d954c8d-014b-4f95-8f4c-5b3dc6aef481" name="Attach_Major_Cnr3X"/>
+			<meta id="d1d6dd03-68ee-486d-91d9-3128eb93cc98" name="Attach_Major_Cnr3Z"/>
+			<meta id="c40f7119-bc55-4dbd-97b1-736280c887c7" name="Attach_Major_Cnr4X"/>
+			<meta id="b499dc3d-6733-493d-b4a2-79d4fbaa7f51" name="Attach_Major_Cnr4Z"/>
+			<meta id="9fe58913-0d4f-4fac-b299-20b7e7d7faed" name="WC01Mesh00">
+				<meta id="7a41fd2d-a71b-49a5-b57d-45a2777961dc" name="WC01Mesh00_0"/>
+				<meta id="528a8315-f8c7-45d5-a10e-5850f5d36ec2" name="WC01Mesh00_1"/>
+				<meta id="bef5b1f8-0578-4754-a95c-c17b071dfe09" name="WC01Mesh00_2"/>
+				<meta id="1e200815-9541-4012-b172-e84f652c3b68" name="WC01Mesh00_3"/>
+			</meta>
+			<meta id="76252fca-1637-4af4-9fb5-3f7225cd679a" name="WC01Mesh01">
+				<meta id="ee344514-1f6a-4103-a38f-58ce41b3c4ec" name="WC01Mesh01_0"/>
+				<meta id="d266c3a4-4e33-411e-9ae6-c7db20bcf805" name="WC01Mesh01_1"/>
+			</meta>
+			<meta id="b3f95586-a2bc-4b9b-91d9-6e20d2be9f89" scriptingId="FES_WC01_SLOT_1" name="WC_Stock_1"/>
+			<meta id="c73a8881-cf29-4a79-b5d3-d03371c8733c" scriptingId="FES_WC01_SLOT_2" name="WC_Stock_2"/>
+			<meta id="9ee0240f-6e9f-4c0e-8a96-3dc8dfb20aa1" scriptingId="FES_WC01_WAIT_1" name="WCWait1"/>
+			<meta id="822ba00a-d0aa-44b5-825e-4abf2fc2a4ef" scriptingId="FES_WC01_WAIT_2" name="WCWait2"/>
+		</meta>
+	</meta>
+</meta>
+<importer type="GamCFbxImporterConfiguration">
+	<WorkFilePath value="utf8:"/>
+	<Md5Checksum value="8a8d44e2418f668b46832c85dbf77878"/>
+	<ModelVersion value="50"/>
+	<LodGenerationProvider value="SIMPLYGON"/>
+	<Scale value="1"/>
+	<PatchMeshOffset value="true"/>
+	<UniqueNodeName value="false"/>
+	<ImportAnimation value="false"/>
+	<IgnoreRootAnimation value="false"/>
+	<FlipXAxis value="true"/>
+	<ZUpSource value="false"/>
+	<MergeDuplicateMeshes value="true"/>
+	<GenerateLod value="false"/>
+	<OverrideExistingLod value="false"/>
+	<NodeConfig type="GenCFbxNodeConfig">
+		<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+		<ChildList>
+			<Item type="GenCFbxNodeConfig">
+				<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+				<ChildList>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="PATH_A_0"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="WC01Mesh00_0"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="WC01Mesh00_1"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="WC01Mesh00_2"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="WC01Mesh00_3"/>
+							</Item>
+						</ChildList>
+						<NodeName value="WC01Mesh00"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="WC01Mesh01_0"/>
+							</Item>
+							<Item type="GenCFbxNodeConfig">
+								<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+								<ChildList/>
+								<NodeName value="WC01Mesh01_1"/>
+							</Item>
+						</ChildList>
+						<NodeName value="WC01Mesh01"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="WC_Stock_1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="WC_Stock_2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="WCWait1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="WCWait2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_L"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_R"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_Cnr1X"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_Cnr1Z"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_Cnr2X"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_Cnr2Z"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_Cnr3X"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_Cnr3Z"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_Cnr4X"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_Cnr4Z"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidZP0"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidZP1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidZP2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidZN0"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidZN1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidZN2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidXP1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidXP2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidXN1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_MidXN2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_CtrZP"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_CtrXP"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_CtrZN"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_CtrXN"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_GapXP"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_GapXN"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_GapZP"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_GapZN"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InL"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InR"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InCnr1X"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InCnr1Z"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InCnr2X"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InCnr2Z"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InCnr3X"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InCnr3Z"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InCnr4X"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InCnr4Z"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidZP0"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidZP1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidZP2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidZN0"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidZN1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidZN2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidXP1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidXP2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidXN1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="Attach_Major_InMidXN2"/>
+					</Item>
+				</ChildList>
+				<NodeName value="WarehouseCPart"/>
+			</Item>
+		</ChildList>
+		<NodeName value="Prefab"/>
+	</NodeConfig>
+	<MaterialList>
+		<Item type="GamCDataMaterialPair">
+			<MaterialGuid value="483bd21d-498f-4433-87f7-156e6ceb6ccb"/>
+			<MaterialName value="Mat_GEN_Metal_Trim_02B_Diff"/>
+		</Item>
+		<Item type="GamCDataMaterialPair">
+			<MaterialGuid value="84d6c53c-4ed9-48a4-a237-0967895dd284"/>
+			<MaterialName value="Mat_GEN_Roof_Stone_01A_Diff"/>
+		</Item>
+		<Item type="GamCDataMaterialPair">
+			<MaterialGuid value="8784e77a-78e5-43b9-9160-03e32d1cfe4d"/>
+			<MaterialName value="Mat_Gen_Rope_01A_Diff"/>
+		</Item>
+		<Item type="GamCDataMaterialPair">
+			<MaterialGuid value="2d03be0d-d9f9-45a9-85b5-a1c176bad595"/>
+			<MaterialName value="Mat_Gen_Rustic_Stone_02A_Diff"/>
+		</Item>
+		<Item type="GamCDataMaterialPair">
+			<MaterialGuid value="6dcbf3c6-9413-43d2-9239-938bf0dd9904"/>
+			<MaterialName value="Mat_Gen_WoodPlanks_Trim_01A_Diff"/>
+		</Item>
+	</MaterialList>
+</importer>
+<assetProcessor type="PlaCModdingBuildingAssetProcessor"/>
+

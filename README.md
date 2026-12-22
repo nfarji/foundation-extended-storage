@@ -38,4 +38,8 @@ Click a picture to see it full size. Every slot holds 100 units. Part A is the c
 ## Credits
 
 - Mod: nfarji.
-- 3D models: ChatGPT with Codex.
+
+Collaborators:
+
+- **ChatGPT** (with Codex): 3D modeling.
+- **Claude** (Claude Code): code and extra help.

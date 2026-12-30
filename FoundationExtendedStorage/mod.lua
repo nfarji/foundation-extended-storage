@@ -168,11 +168,18 @@ local function costOf(kind)
              UpkeepCost = { Collection = { { Resource = "GOLD_COINS", Quantity = upkeep } } } }
 end
 
+-- Walkable inside (0.1.2): villagers enter each part through its door. One NAVIGABLE_PRIVATE polygon per part (floor, it contains every
+-- slot), joined to the outside by the PATH_A nodes of the model, and a COLLIDER mesh with the PLATFORM flag so they walk on the planks.
+-- Polygon X has the opposite sign of the FBX X.
+-- Entrances: Warehouse A at the back, where its gate is drawn open; Warehouse C through its open front; the others at their front door.
 do
     local PARTS = {
-        { key = "A", file = "RSWH_A", slots = 8, workers = 4, width = 12.0, depth = 9.95 },
-        { key = "B", file = "RSWH_B", slots = 4, workers = 4, width = 20.08, depth = 5.86 },
-        { key = "C", file = "RSWH_C", slots = 2, workers = 2, width = 11.4, depth = 5.86 },
+        { key = "A", file = "RSWH_A", slots = 8, workers = 4, width = 12.0, depth = 9.95,
+          floor = { { 5.3, -4.3 }, { -5.3, -4.3 }, { -5.3, 4.3 }, { 5.3, 4.3 } } },
+        { key = "B", file = "RSWH_B", slots = 4, workers = 4, width = 20.08, depth = 5.86,
+          floor = { { 9.6, 2.65 }, { -9.6, 2.65 }, { -9.6, 1 }, { -8.67, 1 }, { -8.67, -0.9 }, { -6.77, -0.9 }, { -6.77, 1 }, { -4.33, 1 }, { -4.33, -0.9 }, { -2.43, -0.9 }, { -2.43, 1 }, { 0.01, 1 }, { 0.01, -0.9 }, { 1.91, -0.9 }, { 1.91, 1 }, { 4.35, 1 }, { 4.35, -0.9 }, { 6.25, -0.9 }, { 6.25, 1 }, { 7.6, 1 }, { 7.6, -2.3 }, { 9.6, -2.3 } } },
+        { key = "C", file = "RSWH_C", slots = 2, workers = 2, width = 11.4, depth = 5.86,
+          floor = { { 5.25, 2.65 }, { -5.25, 2.65 }, { -5.25, 1 }, { -4.33, 1 }, { -4.33, -0.9 }, { -2.43, -0.9 }, { -2.43, 1 }, { 0.01, 1 }, { 0.01, -0.9 }, { 1.91, -0.9 }, { 1.91, 1 }, { 3.3, 1 }, { 3.3, -2.3 }, { 5.25, -2.3 } } },
     }
     local matLayouts = {}
     for i, l in ipairs(layouts) do matLayouts[i] = l end
@@ -197,12 +204,13 @@ do
         local root = id .. "_PREFAB"
         fes:registerAssetId(path, root)
         fes:registerAssetProcessor(file, { DataType = "BUILDING_ASSET_PROCESSOR" })
+        fes:configurePrefabFlagList(path, { "PLATFORM" })
         local slots = {}
         for n = 1, p.slots do
             local loc = id .. "_SLOT_" .. n
             fes:registerAssetId(path .. "/" .. prefix .. "_Stock_" .. n, loc)
             slots[n] = { WarehouseSlotLocator = loc, ResourceLayoutSetup = "FES_MAT_LAYOUT",
-                         MinDistanceToReachResource = (p.key == "A") and ((n > 4) and 5.9 or 4.1) or 3.8 }
+                         MinDistanceToReachResource = (n > 4) and 4 or 2 } -- 2 like the game's warehouse; 5 to 8 are upstairs
         end
         for n = 1, p.workers do
             local wait = id .. "_WAIT_" .. n
@@ -224,6 +232,7 @@ do
             ConstructorData = { DataType = "BUILDING_CONSTRUCTOR_DEFAULT", CoreObjectPrefab = root },
             BuildingZone = { ZoneEntryList = {
                 { Polygon = polygon.createRectangle({ p.width, p.depth }), Type = { DEFAULT = true } },
+                { Polygon = p.floor, Type = { NAVIGABLE_PRIVATE = true } },
                 { Polygon = polygon.createRectangle({ p.width + 0.6, p.depth + 0.85 }), Type = { GRASS_CLEAR = true } } } }
         })
         partIds[#partIds + 1] = id .. "_PART"
@@ -262,11 +271,16 @@ do
     local PARTS = {
         { key = "A", file = "RSGR_A", prefab = "GranaryAPart", slots = { "StockL", "StockR", "StockLoft", "StockRear" },
           waits = { "RSLWait1", "RSLWait2", "RSLWait3", "RSLWait4" }, reach = { 3.5, 3.5, 5.0, 5.0 },
-          zone = { 8.9, 6.9 }, grass = { 9.2, 7.5 } },
+          zone = { 8.9, 6.9 }, grass = { 9.2, 7.5 },
+          floor = { { 4, -2.9 }, { -4, -2.9 }, { -4, 3.3 }, { 4, 3.3 } } },
         { key = "B", file = "RSGR_B", prefab = "GranaryBPart", slots = { "B_Stock_1", "B_Stock_2" }, waits = { "BWait1", "BWait2" },
-          reach = { 5.0, 5.0 }, zone = { 13.15, 4.99 }, grass = { 13.6, 5.74 } },
+          reach = { 2, 2 }, zone = { 13.15, 4.99 }, grass = { 13.6, 5.74 },
+          floor = { { 6.2, 2.35 }, { 4.3, 2.35 }, { 4.3, -0.5 }, { 3, -0.5 }, { 3, 1.1 }, { 1.1, 1.1 }, { 1.1, -0.5 }, { -1.1, -0.5 }, { -1.1, 1.1 }, { -3, 1.1 }, { -3, -0.5 }, { -3.9, -0.5 }, { -3.9, -2.3 }, { 6.2, -2.3 } } },
         { key = "C", file = "RSGR_C", prefab = "GranaryCPart", slots = { "C_Stock_1" }, waits = { "CWait1" },
-          reach = { 5.0 }, zone = { 6.32, 4.94 }, grass = { 6.77, 5.69 } },
+          reach = { 2 }, zone = { 6.32, 4.94 }, grass = { 6.77, 5.69 },
+          -- the stairs belong to the zone: otherwise the ground under them is walkable and villagers cut across them
+          outline = { { 3.16, 6 }, { 0.85, 6 }, { 0.85, 2.47 }, { -3.16, 2.47 }, { -3.16, -2.47 }, { 3.16, -2.47 } },
+          floor = { { 2.9, -2.2 }, { -2.9, -2.2 }, { -2.9, 2.2 }, { 2.9, 2.2 } } },
     }
     local partIds, required = {}, {}
     local totalSlots = 0
@@ -277,6 +291,7 @@ do
         local root = id .. "_PREFAB"
         fes:registerAssetId(path, root)
         fes:registerAssetProcessor(file, { DataType = "BUILDING_ASSET_PROCESSOR" })
+        fes:configurePrefabFlagList(path, { "PLATFORM" })
         local slots = {}
         for n = 1, #p.slots do
             local loc, wait = id .. "_SLOT_" .. n, id .. "_WAIT_" .. n
@@ -300,7 +315,8 @@ do
             Cost = costOf("granary"),
             ConstructorData = { DataType = "BUILDING_CONSTRUCTOR_DEFAULT", CoreObjectPrefab = root },
             BuildingZone = { ZoneEntryList = {
-                { Polygon = polygon.createRectangle(p.zone), Type = { DEFAULT = true } },
+                { Polygon = p.outline or polygon.createRectangle(p.zone), Type = { DEFAULT = true } },
+                { Polygon = p.floor, Type = { NAVIGABLE_PRIVATE = true } },
                 { Polygon = polygon.createRectangle(p.grass), Type = { GRASS_CLEAR = true } } } }
         })
         partIds[#partIds + 1] = id .. "_PART"

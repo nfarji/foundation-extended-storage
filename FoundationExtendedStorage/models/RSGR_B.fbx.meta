@@ -9,6 +9,7 @@
 		<meta id="c6e6cf00-4700-4bee-8dbd-16a3ba23fa42" name="B01Mesh01_Tex_Gen_Rustic_Stone_02A_Diff"/>
 		<meta id="0acc0ba8-6737-4b7e-8333-60ae35fcc4bb" name="B01Mesh01_Tex_Gen_Wall_Stucco_02A_Diff"/>
 		<meta id="0f8328a7-003e-423b-b01f-347d320bacf2" name="B01Mesh01_Mat_GEN_Metal_Trim_02B_Diff"/>
+		<meta id="fc45b346-f350-42ba-9b57-f946a908d5b5" name="GranaryBPart_COLLIDER"/>
 	</meta>
 	<meta id="9b2ef84d-f0df-4600-ad3d-ad39e40c8c03" name="Prefab">
 		<meta id="c0fbe7f0-be1d-4b32-ac3b-eb430d6b1819" scriptingId="RSS_GR_B_PREFAB" name="GranaryBPart">
@@ -77,12 +78,13 @@
 			<meta id="1f6f6e43-5bde-45c5-986c-dcad3039843d" name="Attach_Major_GapXN"/>
 			<meta id="59b67c63-ad34-47ec-83ba-52e870cc796e" name="Attach_Major_GapZP"/>
 			<meta id="caf03fb5-56b7-40ff-8c2e-8a0392e4e790" name="Attach_Major_GapZN"/>
+			<meta id="296fd469-ffb4-42c2-a96f-e6ddf74bcc7c" name="PATH_A_2"/>
 		</meta>
 	</meta>
 </meta>
 <importer type="GamCFbxImporterConfiguration">
 	<WorkFilePath value="utf8:"/>
-	<Md5Checksum value="cdf0f24856415d15b2c87db3a2fcf66d"/>
+	<Md5Checksum value="34fcc34d5c7a7ecd81175293218ff9a2"/>
 	<ModelVersion value="50"/>
 	<LodGenerationProvider value="SIMPLYGON"/>
 	<Scale value="1"/>
@@ -417,6 +419,11 @@
 						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
 						<ChildList/>
 						<NodeName value="Attach_Major_GapZN"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="PATH_A_2"/>
 					</Item>
 				</ChildList>
 				<NodeName value="GranaryBPart"/>

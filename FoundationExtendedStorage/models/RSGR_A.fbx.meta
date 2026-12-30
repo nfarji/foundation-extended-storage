@@ -31,6 +31,7 @@
 		<meta id="eb3b9826-dde8-433e-a772-40bebdcc0a09" name="A04Mesh13_Tex_Gen_WoodPlanks_Trim_01A_Diff"/>
 		<meta id="56097385-658a-408e-a6ec-a27a0c24dfac" name="A04Mesh13_Tex_Gen_Rope_01A_Diff"/>
 		<meta id="d70c760b-c225-4cca-93f8-5adb3bf1ff3f" name="A04Mesh25_Tex_Gen_WoodPlanks_Trim_01A_Diff"/>
+		<meta id="1a13b0c9-03a3-471f-b585-bac4a460f98c" name="GranaryAPart_COLLIDER"/>
 	</meta>
 	<meta id="53129fc1-6a46-49fd-a559-9d264ac425d5" name="Prefab">
 		<meta id="d691720f-9de7-4e7e-9fca-22b817ab1a9a" name="A04Distribution">
@@ -213,7 +214,7 @@
 </meta>
 <importer type="GamCFbxImporterConfiguration">
 	<WorkFilePath value="utf8:"/>
-	<Md5Checksum value="d64ff8e9865494fb1e1b35604ef04853"/>
+	<Md5Checksum value="07ba946ba8b13888495d840ecd426775"/>
 	<ModelVersion value="50"/>
 	<LodGenerationProvider value="SIMPLYGON"/>
 	<Scale value="1"/>

@@ -12,6 +12,7 @@
 		<meta id="54b44f33-a468-4ae3-8933-8c5a6a89d63c" name="C01Mesh02_Tex_Gen_WoodPlanks_Trim_01A_Diff"/>
 		<meta id="00637573-a1dc-457c-b32b-c58088e94578" name="C01Mesh02_Tex_Gen_Rope_01A_Diff"/>
 		<meta id="8ad46e6c-12c9-4060-9802-cd5001116039" name="C01Mesh03_Tex_Gen_WoodPlanks_Trim_01A_Diff"/>
+		<meta id="ab12209a-b053-41bd-98f9-c2e72b4f29d2" name="GranaryCPart_COLLIDER"/>
 	</meta>
 	<meta id="36c87f13-9fcc-47c4-9186-23aadf203c61" name="Prefab">
 		<meta id="80d2c846-fe8e-4fb9-9086-132a6ed38cf2" scriptingId="RSS_GR_C_PREFAB" name="GranaryCPart">
@@ -82,12 +83,15 @@
 			<meta id="5b45c01e-8a22-46bc-a22f-7a3e1f04da5b" name="Attach_Major_GapXN"/>
 			<meta id="8897949f-c0f4-42b0-8746-2b00b07cf7ce" name="Attach_Major_GapZP"/>
 			<meta id="6c95bebf-7f00-43c6-8f32-0f7e0b12afdd" name="Attach_Major_GapZN"/>
+			<meta id="2804fc26-ab13-4c36-be81-6f394ac6c1cd" name="PATH_A_1"/>
+			<meta id="1e3abe27-3c21-4ca0-bae2-a9dfe25f1d69" name="PATH_A_2"/>
+			<meta id="5ed9fb06-a3a6-416a-843c-aa7d2dd80ea4" name="PATH_A_3"/>
 		</meta>
 	</meta>
 </meta>
 <importer type="GamCFbxImporterConfiguration">
 	<WorkFilePath value="utf8:"/>
-	<Md5Checksum value="396796cd787436a27d59519a75a02bce"/>
+	<Md5Checksum value="6d146d3a39673a0b484d8448bcb38b35"/>
 	<ModelVersion value="50"/>
 	<LodGenerationProvider value="SIMPLYGON"/>
 	<Scale value="1"/>
@@ -428,6 +432,21 @@
 						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
 						<ChildList/>
 						<NodeName value="Attach_Major_GapZN"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="PATH_A_1"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="PATH_A_2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="PATH_A_3"/>
 					</Item>
 				</ChildList>
 				<NodeName value="GranaryCPart"/>

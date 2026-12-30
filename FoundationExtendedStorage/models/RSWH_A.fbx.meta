@@ -11,6 +11,7 @@
 		<meta id="24ebd0bf-116d-4ff1-ba11-ec703d117301" name="WA03Mesh03_Tex_Gen_WoodPlanks_Trim_01A_Diff"/>
 		<meta id="bb11c449-7b6f-47b8-ad8a-c319772deffa" name="WA03Mesh03_Tex_Gen_Rope_01A_Diff"/>
 		<meta id="4bb0ab54-d332-44f3-9d9d-a2b210807374" name="WA03Mesh03_Mat_GEN_Metal_Trim_02B_Diff"/>
+		<meta id="040e29c8-48fa-467d-acf6-665181a35baa" name="WarehouseAPart_COLLIDER"/>
 	</meta>
 	<meta id="26e200af-c7e2-4664-b7dc-b775f3d7dd00" name="Prefab">
 		<meta id="4990d6bb-cb24-40f2-baf2-1d3585de5bbe" scriptingId="FES_WA03_PREFAB" name="WarehouseAPart">
@@ -93,12 +94,14 @@
 			<meta id="9a910254-26b9-461c-82ec-dc0bf63984a4" scriptingId="FES_WA03_WAIT_2" name="WAWait2"/>
 			<meta id="cc38075a-dda7-413e-9d11-b464ff2c67eb" scriptingId="FES_WA03_WAIT_3" name="WAWait3"/>
 			<meta id="6e79fa30-2cc6-4312-9e75-e4091c2c993e" scriptingId="FES_WA03_WAIT_4" name="WAWait4"/>
+			<meta id="2979def8-b695-4ccc-9dc6-cb2bfc735f56" name="PATH_A_2"/>
+			<meta id="02196fe8-d78e-48d5-bb04-0b24bafea4c6" name="PATH_A_3"/>
 		</meta>
 	</meta>
 </meta>
 <importer type="GamCFbxImporterConfiguration">
 	<WorkFilePath value="utf8:"/>
-	<Md5Checksum value="f0539487ea97d08381382cc85ea230e4"/>
+	<Md5Checksum value="21e526457fe9b888b3af7f8d8dbf13e8"/>
 	<ModelVersion value="50"/>
 	<LodGenerationProvider value="SIMPLYGON"/>
 	<Scale value="1"/>
@@ -495,6 +498,16 @@
 						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
 						<ChildList/>
 						<NodeName value="Attach_Major_InMidXN2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="PATH_A_2"/>
+					</Item>
+					<Item type="GenCFbxNodeConfig">
+						<LodConfig value="00000000-0000-0000-0000-000000000000"/>
+						<ChildList/>
+						<NodeName value="PATH_A_3"/>
 					</Item>
 				</ChildList>
 				<NodeName value="WarehouseAPart"/>

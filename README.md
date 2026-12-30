@@ -23,6 +23,13 @@ Click a picture to see it full size. Every slot holds 100 units. Part A is the c
 - **Edit menu:** every building accepts the game's decorations plus the Labour fences, walls, gates and doors.
 - **Languages:** English and Spanish.
 
+## What's new in 0.1.2
+
+- **Fixed: villagers now walk inside and reach every slot.** In 0.1.1 some slots stayed empty and workers got stuck.
+- **The entrance of the big Warehouse (part A) is now at its open gate, on the opposite side.** If you already built it, rotate it so the open gate faces your road, and keep that side free. It also works without rotating it, but workers walk around the building.
+- Warehouse part C is now entered through its open front, and villagers use the stairs of Granary part C.
+- Nothing to demolish: load your save and the buildings you already have take the fix.
+
 ## Install
 
 1. Copy the `FoundationExtendedStorage` folder into your Foundation `mods` folder (`%LocalAppData%\Polymorph Games\Foundation\mods`).

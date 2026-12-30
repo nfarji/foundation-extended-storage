@@ -23,12 +23,9 @@ Click a picture to see it full size. Every slot holds 100 units. Part A is the c
 - **Edit menu:** every building accepts the game's decorations plus the Labour fences, walls, gates and doors.
 - **Languages:** English and Spanish.
 
-## What's new in 0.1.2
+## Updating from 0.1.1
 
-- **Fixed: villagers now walk inside and reach every slot.** In 0.1.1 some slots stayed empty and workers got stuck.
-- **The entrance of the big Warehouse (part A) is now at its open gate, on the opposite side.** If you already built it, rotate it so the open gate faces your road, and keep that side free. It also works without rotating it, but workers walk around the building.
-- Warehouse part C is now entered through its open front, and villagers use the stairs of Granary part C.
-- Nothing to demolish: load your save and the buildings you already have take the fix.
+The entrance of the big Warehouse (part A) is now at its open gate, on the opposite side: if you already built it, rotate it so the open gate faces your road, and keep that side free. Nothing to demolish. All the changes are in the [version history](#version-history).
 
 ## Install
 
@@ -37,10 +34,24 @@ Click a picture to see it full size. Every slot holds 100 units. Part A is the c
 
 ## Good to know
 
-- This is a **beta**. Feedback is welcome.
+- This is a **BETA**. Feedback is welcome.
 - A save that bought *Storage Improvement* **before** the mod was installed does not receive the buildings from that advance.
 - The game's Wall Lantern shows in the edit menu of both buildings but cannot be placed yet: the models have no light nodes.
 - Before removing the mod, demolish its buildings and save. A save that still has them can crash the game once the mod is gone.
+
+## Version history
+
+### 0.1.2
+
+- **Fixed: slots that never filled and workers getting stuck.** In 0.1.1 the parts had no walkable floor inside and their path stopped outside the building, so villagers delivered from the outside and could not reach some slots. Which slots failed changed from one building to another, and could change after loading a save. Now every part has a floor the villagers walk on and an entrance that leads inside, and they reach every slot.
+- **Changed: the entrance of the big Warehouse (part A) is now at its open gate.** It was on the opposite side, where the gate is closed. If you already built it, rotate it so the open gate faces your road, and keep that side free. It also works without rotating it, but workers walk around the building.
+- **Changed: Warehouse part C is entered through its open front**, instead of through a closed door.
+- **Fixed: villagers use the stairs of Granary part C.** They climb to the raised floor and walk on it, instead of delivering from the ground.
+- **Your save:** nothing to demolish. Load your save and the buildings you already have take the fixes.
+
+### 0.1.1
+
+- First public **BETA**.
 
 ## Credits
 
